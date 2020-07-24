@@ -8,3 +8,4 @@ This is a suggestion on ways to improve empress software development and IT work
 7. Set up [Releases](https://docs.github.com/en/github/administering-a-repository/managing-releases-in-a-repository) for empress graphical user interface executables. Currently, the executables are uploaded as artifacts that expire in 60 days, so we have to download the artifacts, upload to Google Drive, and give our users the link to Google Drive, which can be inconvenient.
 8. Try out GitHub Projects as a way of tracking issues and milestones.
 9. Discuss software architecture more, using diagrams and examples. We could start using [Lucidchart](https://www.lucidchart.com/pages/) to help create diagrams. Lucidchart is free for academia!
+10. Add templates for issues and pull requests! We can also have [multiple templates for issues for users to choose from](https://github.com/microsoft/vscode/issues/new/choose).
