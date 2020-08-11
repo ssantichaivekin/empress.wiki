@@ -8,7 +8,7 @@ In the future, empress executables will be published on [Empress GitHub Releases
 
 3. Double click on the `empress` application. 
 
-4. MacOS has a security system installed that will not allow you to open applications from untrusted sources. If you are on macOS Mojave, you will have an option to open the gui. Just click Open. If you are on macOS Catalina, it will politely insist that you move the application to the trash. Please don't move the application to the trash. Instead, open `Security & Privacy` in `System Preferences` and you will see there is a button that says `Open Anyway`. Click on that button and it will open empress gui application.
+4. MacOS has a security system installed that will not allow you to open applications from untrusted sources. If you are on macOS Mojave, you will have an option to open the gui. Just click `Open`. If you are on macOS Catalina, it will politely insist that you move the application to the trash. Please don't move the application to the trash. Instead, open `Security & Privacy` in `System Preferences` and you will see there is a button that says `Open Anyway`. Click on that button and it will open empress gui application.
 
 **Linux:**
 
