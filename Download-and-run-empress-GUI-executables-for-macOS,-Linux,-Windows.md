@@ -2,7 +2,7 @@ In the future, empress executables will be published on [Empress GitHub Releases
 
 **MacOS:**
 
-1. Go to the latest releases on [Empress GitHub Releases page][releases-link] and download the file named `macos-empress-app`.
+1. Go to the latest releases on [Empress GitHub Releases page][releases-link] and download the zip file named `macos-empress-app`.
 
 2. After you download, double click to extract the zipped application to the same place as the downloaded location. An application named `empress` will appear.
 
@@ -12,7 +12,7 @@ In the future, empress executables will be published on [Empress GitHub Releases
 
 **Linux:**
 
-1. Go to the latest releases on [Empress GitHub Releases page][releases-link] and download the file named `linux-empress-app`.
+1. Go to the latest releases on [Empress GitHub Releases page][releases-link] and download the zip file named `linux-empress-app`.
 
 2. After you download, extract the whole directory to a place you want. You can do this by right-clicking on the folder and pressing `Extract Here`. It is important that you extract the whole directory and not just the executable file. 
 
@@ -22,7 +22,7 @@ In the future, empress executables will be published on [Empress GitHub Releases
 
 **Windows:**
 
-1. Go to the latest releases on [Empress GitHub Releases page][releases-link] and download the file named `windows-empress-app`.
+1. Go to the latest releases on [Empress GitHub Releases page][releases-link] and download the zip file named `windows-empress-app`.
 
 2. After you download, extract the whole directory to a place you want. You can do this by right-clicking the folder and pressing `Extract All`. It is important that you extract the whole directory and not just the executable file.
 
