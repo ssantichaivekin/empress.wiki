@@ -1,6 +1,6 @@
 # For non-developers:
 
-[Empress Website](https://sites.google.com/g.hmc.edu/empress/)
+[Empress Website](https://sites.google.com/g.hmc.edu/empress/) (contains theory and tutorials)
 
 [Download and Run Empress Application for macOS, Linux, Windows](https://github.com/ssantichaivekin/empress/wiki/Download-and-Run-Empress-Application-for-macOS,-Linux,-Windows)
 
