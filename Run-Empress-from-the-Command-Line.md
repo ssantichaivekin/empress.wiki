@@ -1,4 +1,4 @@
-# Run Empress Graphical User Interface (GUI)
+# Run Empress Graphical User Interface (GUI) from the Command Line
 Make sure you are in the downloaded empress folder and have already run `pipenv shell`. Note that empress will not work if you run `pipenv shell` outside of the empress folder and then change the directory to the empress folder afterward.
 
 In the empress folder, type:
@@ -6,14 +6,14 @@ In the empress folder, type:
 python empress_gui.py
 ```
 
-## Empress Command Line Interface (CLI) Overview
+# Empress Command Line Interface (CLI) Overview
 Empress supports the following functionality:
 * DTL Reconciliation - `reconcile`
 * Costscape - `costscape`
 * Pair-distance Histogram - `histogram`
 * Cluster MPR - `clumpr`
 
-## Run Empress Command Line Interface (CLI)
+# Run Empress Command Line Interface (CLI)
 
 To see help, run:
 ```bash
