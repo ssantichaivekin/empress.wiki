@@ -60,7 +60,7 @@ Go to terminal, run:
 ```bash
 cd empress  # go to the empress folder you downloaded from last step
 pipenv lock --keep-outdated # look for required dependencies
-pipenv install  # create a virtual environment and install dependencies
+pipenv install --dev # create a virtual environment and install dependencies for development
 pipenv shell  # enter the virtual environment with dependencies installed
 ```
 Every time you restart the terminal, make sure you run `pipenv shell` before running empress script.
