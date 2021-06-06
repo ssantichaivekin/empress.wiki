@@ -12,6 +12,7 @@ Empress uses python 3.7. If you don't have python 3.7 installed, follow the inst
 ```bash
 brew install python@3.7
 ```
+Note: This distribution of python has some problems with dark mode. If you are developing the GUI, use light mode.
 
 ### For Windows
 1. Go to [python.org website](https://www.python.org/downloads/release/python-378/) and scroll down to Files section.
