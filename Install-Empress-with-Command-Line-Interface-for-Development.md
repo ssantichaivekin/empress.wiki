@@ -1,5 +1,3 @@
-# Install eMPRess for development
-
 ## Install python
 Empress uses python 3.7. If you don't have python 3.7 installed, follow the installation instructions below.
 
