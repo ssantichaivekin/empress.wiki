@@ -16,7 +16,9 @@
 
 3. Enter the directory and find a file named `empress_gui`. Right-click on that file and click on the `Permissions` tab. Then, check the box that says `Allow executing file as a program.`
 
-4. Double click on empress_gui to run empress.
+4. Double click on `empress_gui` to run empress.
+
+5. Depending on your system, you might not be able to double click to run the executable. In that case, open the terminal and run `./empress_gui` from terminal.
 
 **Windows:**
 
