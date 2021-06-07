@@ -6,7 +6,9 @@
 
 3. Double click on the `empress` application. 
 
-4. MacOS has a security system installed that will not allow you to open applications from untrusted sources. If you are on macOS Mojave, you will have an option to open the application. Just click `Open`. If you are on macOS Catalina, it will politely insist that you move the application to the trash. Please don't move the application to the trash. Instead, open `Security & Privacy` in `System Preferences` and you will see there is a button that says `Open Anyway`. Click on that button and it will open the empress application.
+4. If a dialogue box pops up and ask whether you are sure you want to open, click `Open`.
+
+5. If a dialogue box pops up and says empress cannot be opened because the developer cannot be verified, open `Security & Privacy` in `System Preferences` and you will see there is a button that says `Open Anyway`. Click on that button and it will open the empress application.
 
 **Linux:**
 
