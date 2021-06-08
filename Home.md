@@ -6,7 +6,7 @@
 
 # For developers:
 
-[Install Empress for Development](https://github.com/ssantichaivekin/empress/wiki/Install-Empress-for-Development)
+[[Install Empress for Development|Install-Empress-with-Command-Line-Interface-for-Development]]
 
 [Run Empress from the Command Line](https://github.com/ssantichaivekin/empress/wiki/Run-Empress-from-the-Command-Line)
 
