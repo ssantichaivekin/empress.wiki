@@ -23,13 +23,6 @@ Note: This distribution of python has some problems with dark mode. If you are d
 sudo apt-get install python3.7-dev tk-dev python3.7-tk
 ```
 
-## Install tk (Linux only)
-Empress uses tk to create the GUI. MacOS and python.org python's distribution ships with tk, so macOS and Windows user do not have to follow this step.
-Install tk
-```bash
-sudo apt-get install tk-dev python3.7-tk
-```
-
 ## Install goes (macOS and Linux only)
 ### For macOS
 ```bash
