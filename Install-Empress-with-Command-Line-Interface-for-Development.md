@@ -2,12 +2,12 @@
 Empress uses python 3.7. If you don't have python 3.7 installed, follow the installation instructions below.
 
 ### For macOS
-1. Go to [python.org website](https://www.python.org/downloads/release/python-379/) and scroll down to Files section.
+1. Go to [python.org website by clicking this link](https://www.python.org/downloads/release/python-379/) and scroll down to Files section.
 2. Download the macOS x86-64 executable installer.
 3. Use the installer to install python.
 
 ### For Windows
-1. Go to [python.org website](https://www.python.org/downloads/release/python-378/) and scroll down to Files section.
+1. Go to [python.org website by clicking this link](https://www.python.org/downloads/release/python-378/) and scroll down to Files section.
 2. Download the Windows x86-64 executable installer.
 3. Use the installer to install python.
 
