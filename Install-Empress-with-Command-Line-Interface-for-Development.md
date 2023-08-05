@@ -2,15 +2,9 @@
 Empress uses python 3.7. If you don't have python 3.7 installed, follow the installation instructions below.
 
 ### For macOS
-1. Install [Homebrew package manager](https://brew.sh/).
-```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
-2. Install python 3.7 using homebrew.
-```bash
-brew install python@3.7
-```
-Note: This distribution of python has some problems with dark mode. If you are developing the GUI, use light mode.
+1. Go to [python.org website](https://www.python.org/downloads/release/python-379/) and scroll down to Files section.
+2. Download the macOS x86-64 executable installer.
+3. Use the installer to install python.
 
 ### For Windows
 1. Go to [python.org website](https://www.python.org/downloads/release/python-378/) and scroll down to Files section.
@@ -51,8 +45,15 @@ git clone https://github.com/ssantichaivekin/empress.git
 Go to terminal, run:
 ```bash
 cd empress  # go to the empress folder you downloaded from last step
-pipenv lock --keep-outdated # look for required dependencies
 pipenv install --dev # create a virtual environment and install dependencies for development
 pipenv shell  # enter the virtual environment with dependencies installed
 ```
 Every time you restart the terminal, make sure you run `pipenv shell` before running empress script.
+
+If you make a mistake during your installation and you want to reinstall your environment, run
+```bash
+pipenv --rm
+```
+at the root directory of empress project before starting over.
+
+If you have trouble installing the dependency removing `Pipfile.lock` at the root of the project might resolve the issue.
