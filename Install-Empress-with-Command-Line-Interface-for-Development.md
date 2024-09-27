@@ -57,3 +57,8 @@ pipenv --rm
 at the root directory of empress project before starting over.
 
 If you have trouble installing the dependency removing `Pipfile.lock` at the root of the project might resolve the issue.
+
+## Run empress GUI
+```bash
+python empress_gui.py
+```
